@@ -1,10 +1,10 @@
 cask "privy" do
-  version "0.1.0"
-  sha256 "9ef8baac9a42da8da55888cc339083bc1eae1aa7f555d80cbcd79e266cd12a45"
+  version "0.2.0"
+  sha256 "2dd0a1609024e4a62dd7f4ac0e42592df0e9911bb185e1e2324d845a0730ef0b"
 
   url "https://github.com/TaraJura/privy/releases/download/v#{version}/privy-#{version}-arm64.pkg"
   name "Privy"
-  desc "Local CLI for reversible DOCX anonymization using AI"
+  desc "Local drag-and-drop DOCX anonymization using AI"
   homepage "https://github.com/TaraJura/privy"
 
   pkg "privy-#{version}-arm64.pkg"
@@ -16,7 +16,7 @@ cask "privy" do
             ]
 
   caveats <<~EOS
-    The first time you run `privy anonymize`, the GLiNER language model
-    (~750 MB) will be downloaded. This is a one-time download.
+    Run `privy` to open the GUI. The first time you anonymize a document,
+    the GLiNER language model (~750 MB) will be downloaded automatically.
   EOS
 end
