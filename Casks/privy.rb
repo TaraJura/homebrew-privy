@@ -1,6 +1,6 @@
 cask "privy" do
-  version "0.2.0"
-  sha256 "2dd0a1609024e4a62dd7f4ac0e42592df0e9911bb185e1e2324d845a0730ef0b"
+  version "0.2.1"
+  sha256 "e5816dc93fcbb9d28dd87b6f9cb0ca91cc7e078a913067f5451dd46469e16425"
 
   url "https://github.com/TaraJura/privy/releases/download/v#{version}/privy-#{version}-arm64.pkg"
   name "Privy"
@@ -13,10 +13,12 @@ cask "privy" do
             delete:  [
               "/usr/local/lib/privy",
               "/usr/local/bin/privy",
+              "/Applications/Privy.app",
             ]
 
   caveats <<~EOS
-    Run `privy` to open the GUI. The first time you anonymize a document,
-    the GLiNER language model (~750 MB) will be downloaded automatically.
+    Privy is available in your Applications folder and from the terminal.
+    The first time you anonymize a document, the GLiNER language model
+    (~750 MB) will be downloaded automatically.
   EOS
 end
