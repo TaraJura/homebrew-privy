@@ -1,6 +1,6 @@
 cask "privy" do
   version "0.1.0"
-  sha256 "4d06e58510cd54a47e28f0c3e8a6c0cdf9cefb90a9c4ffc1c2573a86b2cc398e"
+  sha256 "9ef8baac9a42da8da55888cc339083bc1eae1aa7f555d80cbcd79e266cd12a45"
 
   url "https://github.com/TaraJura/privy/releases/download/v#{version}/privy-#{version}-arm64.pkg"
   name "Privy"
